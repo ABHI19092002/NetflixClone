@@ -1,0 +1,298 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Roboto, sans-serif;
+    scroll-behavior:auto;
+}
+
+body{
+    position: relative;
+    height:100vh;
+    background-color: rgb(7, 7, 7);
+    color: aliceblue;
+    overflow-x: hidden ;
+}
+
+h5{
+    font-family: 'Ubuntu Condensed', sans-serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.ved{
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+}
+
+/* FEATURED STYLES */
+.featured{
+    height: 90vh;
+    
+}
+
+.featured img {
+    width: 100%;
+    height: 100%;
+}
+
+.info{   
+    width: 35%;
+    left: 60px;
+    bottom: 20%;
+}
+
+.info img{
+    bottom: 20%;
+    padding-bottom: 30px;
+}
+
+.info p{
+    font-family: 'Kanit', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.play{
+    display: flex;
+    margin: 30px 30px 30px 0;
+    justify-content: flex-start;
+}
+
+.desc{
+    color: azure;
+}
+
+.avtr-img{
+    outline:none;
+    border: none;
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    
+}
+
+.avtr-btn{
+    border:none;
+    outline: none;
+    background:#000;
+    background-color: black;
+    border-radius: 100%;
+}
+
+/* WATCH CONTENT */
+.movie-div{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    overflow-y: hidden;
+}
+
+.movie-div h4{
+    text-decoration: none;
+    position: absolute;
+    color: aliceblue;
+    z-index: 999;
+}
+
+.movie{
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;  
+}
+
+/* REGISTER PAGE */
+
+.register-page{
+    height: 100vh;
+    width: 100%;
+    background-image: url("https://repository-images.githubusercontent.com/299409710/b42f7780-0fe1-11eb-8460-e459acd20fb4");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.register-bar{
+    padding: 10px 50px;
+    justify-content: space-between;
+}
+
+.register-content{
+    position: absolute;
+    top: 35%;
+    left: 25%;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-content h1{
+    font-size: 4rem;
+}
+
+.register-content h5{
+    font-size: 1.5rem;
+    padding: 10px 0;
+}
+
+.register-content p{
+    font-size: 1.2rem;
+}
+
+.register-input input{
+    height: 40px;
+    width:30.6rem;
+}
+
+.register-password input{
+    height: 40px;
+    width:30.6rem;
+}
+
+/* LOGIN PAGE */
+
+.login-form form{
+    padding: 33px 40px;
+    position: absolute;
+    height: auto;
+    width: 26%;
+    left: 40%;
+    top: 30%;
+    color: #fff;
+    background-color: rgb(29, 28, 28);
+}
+
+.login-form a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.login-form input{
+    padding: 23px 0;
+    margin: 17px 0;
+    display: flex;
+    height: 40px;
+    width:22rem;
+    border-radius: 6px;
+}
+
+/* MOVIE CARDS */
+.movie-type-heading{
+    margin-top: 30px;
+    margin-left: 40px;
+}
+
+.netflix-carousel{
+    margin-left: 40px;
+}
+
+.carousel-inner{
+    position: relative;
+    overflow: visible;
+}
+
+.carousel-cards{
+    height: 13rem;
+}
+
+/* .carousel-indicators{
+    display: none;
+} */
+
+.carousel-control-prev{
+    background-color: rgb(46, 44, 44);
+    position: absolute;
+    left: 0;
+    height: 10.1rem;
+    width: 3rem;
+}
+
+.carousel-control-next{
+    background-color: rgb(46, 44, 44);
+    position: absolute;
+    right: 0;
+    height: 10.1rem;
+    width: 3rem;
+}
+
+.movie-card{
+    background-color: rgb(7, 7, 7);
+    width: 18rem;
+    cursor: default;
+}
+
+.movie-card-img{
+    max-width: 100%;
+    height: 10rem;
+    object-fit: inherit;
+}
+
+/* HOVERED CARD */
+.hovering-card{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: large;
+    position: absolute;
+    top: -120px;
+    z-index: 999;
+    min-width: 23rem;
+    background-color: rgb(24, 26, 26);
+}
+
+.hover-p{
+    color: rgb(16, 216, 16);
+}
+
+.hovering-details{
+    color: rgb(167, 160, 160);
+    padding-top: 15px;
+}
+
+.fa-play-circle-o{
+    color: white;
+    cursor: pointer;
+}
+
+.age-p{
+    font-size: 17px;
+    border: 2px solid rgb(167, 160, 160);
+}
+
+.hovering-desc{
+    font-size: 16px;
+}
+
+.hovering-genre{
+    font-size: 16px;
+}
+
+.genre-dropdown{
+    top: 80px;
+    left: 58px;
+}
+
+.dropdown-menu{
+    background-color: rgb(82, 81, 81);
+}
+
+.dropdown-item{
+    color: white;
+}
+
+.heart-btn{
+    color: white;
+    background-color: #181A1A;
+    border: none;
+    outline: none;
+}
+
+.up-btn{
+    color: white;
+    background-color: #181A1A;
+    border: none;
+    outline: none;
+}
